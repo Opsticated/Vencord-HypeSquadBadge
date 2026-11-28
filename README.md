@@ -24,7 +24,7 @@ This is a custom plugin for a Vencord build from source.
 
 ## How to Use
 
-Type `/hypesquad` in Discord and select the HypeSquad house you want to set your badge to.
+Type `/hypesquad` in any Discord channel and select the HypeSquad house you want to set your badge to.
 
 Available houses:
 
